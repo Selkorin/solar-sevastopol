@@ -1,0 +1,13 @@
+node_modules
+.next
+.open-next
+out
+dist
+.DS_Store
+*.log
+.env*
+!.env.example
+upload/
+.agents/
+.codex/
+.git/

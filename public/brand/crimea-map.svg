@@ -1,0 +1,26 @@
+<svg viewBox="0 0 470 336" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="land" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#1B5668"/><stop offset="1" stop-color="#0E3443"/>
+    </linearGradient>
+    <linearGradient id="coast" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#58A3B5"/><stop offset="1" stop-color="#2E7385"/>
+    </linearGradient>
+  </defs>
+  <path d="M 131 18.5 L 135 19.5 L 146 32.5 L 152 26.5 L 153.5 36 L 159 43.5 L 163 43.5 L 168 35.5 L 172 35.5 L 180 42.5 L 195 43.5 L 200 50.5 L 209 48.5 L 209.5 52 L 213.5 56 L 210.5 65 L 214 68.5 L 220 63.5 L 224 69.5 L 237 56.5 L 237.5 60 L 233.5 67 L 222.5 79 L 227 82.5 L 240 71.5 L 245 79.5 L 252.5 78 L 252.5 85 L 249 85.5 L 241.5 92 L 245 95.5 L 255 91.5 L 262 98.5 L 265 96.5 L 269 100.5 L 273 98.5 L 281.5 106 L 286.5 115 L 289.5 128 L 274.5 144 L 279 149.5 L 288 146.5 L 293 150.5 L 303 151.5 L 311 156.5 L 317 157.5 L 321 163.5 L 328 163.5 L 336 157.5 L 343 157.5 L 349 153.5 L 361 150.5 L 365.5 146 L 366.5 140 L 373 134.5 L 381 142.5 L 394 143.5 L 400.5 138 L 400.5 133 L 409 128.5 L 428 126.5 L 438 130.5 L 443 129.5 L 451 134.5 L 456 133.5 L 459.5 138 L 459.5 142 L 454 144.5 L 448 142.5 L 437.5 156 L 437.5 179 L 441.5 184 L 436 188.5 L 424 188.5 L 414 193.5 L 410 193.5 L 398 184.5 L 394.5 188 L 393 194.5 L 374 198.5 L 372.5 193 L 356 180.5 L 337 180.5 L 323.5 195 L 326.5 199 L 321.5 205 L 319 207.5 L 317 205.5 L 313 206.5 L 308 214.5 L 302 214.5 L 295.5 221 L 295.5 225 L 291 231.5 L 284 227.5 L 278 228.5 L 273 226.5 L 268 230.5 L 266 228.5 L 260 230.5 L 257 228.5 L 247 231.5 L 226 243.5 L 213.5 259 L 208.5 268 L 209.5 271 L 204 270.5 L 198 278.5 L 195 277.5 L 189 284.5 L 179 289.5 L 176 294.5 L 169 295.5 L 167 293.5 L 162 295.5 L 160 293.5 L 152 293.5 L 144 298.5 L 135 292.5 L 126 280.5 L 121 281.5 L 112 278.5 L 105.5 270 L 120.5 259 L 122.5 255 L 121.5 234 L 128.5 225 L 127.5 200 L 120.5 187 L 108 176.5 L 100 177.5 L 95 174.5 L 88 179.5 L 82 173.5 L 75 170.5 L 73.5 166 L 63.5 156 L 71.5 146 L 68 142.5 L 55 147.5 L 33 145.5 L 24 151.5 L 16 151.5 L 8 149.5 L 4.5 142 L 12 131.5 L 15 131.5 L 26 121.5 L 40 119.5 L 50 106.5 L 58 100.5 L 73 95.5 L 80 86.5 L 83 88.5 L 94 86.5 L 105 78.5 L 111 75.5 L 120 74.5 L 126 69.5 L 133 71.5 L 141.5 60 L 136 54.5 L 132 56.5 L 129.5 54 L 129.5 42 L 131.5 39 L 129.5 35 L 131.5 31 Z" fill="url(#land)" stroke="url(#coast)" stroke-width="3.5" stroke-linejoin="round"/>
+  <path d="M77 193c56 17 102 28 154 19 42-7 79-29 120-35 31-5 57-1 84 6" fill="none" stroke="#2B6675" stroke-width="2" stroke-linecap="round" opacity=".72"/>
+  <path d="M112 244c51 11 101 13 148-4 36-13 68-35 108-38" fill="none" stroke="#255968" stroke-width="1.4" stroke-linecap="round" opacity=".68"/>
+  <circle cx="132" cy="27" r="5" fill="#F6A21E" opacity=".92"/>
+  <text x="235" y="177" text-anchor="middle" fill="#FFFFFF" fill-opacity=".09" font-family="Arial, sans-serif" font-size="47" font-weight="800" letter-spacing="8">КРЫМ</text>
+
+  <g font-family="Arial, sans-serif" font-size="10.5" font-weight="800" font-style="italic" fill="#FFFFFF" stroke="#0B2733" stroke-opacity=".42" stroke-width="2.4" paint-order="stroke fill" stroke-linejoin="round">
+    <g transform="translate(91 160)"><circle r="13" fill="#F6A21E" fill-opacity=".19" stroke="none"/><circle r="5" fill="#F6A21E" stroke="#FFFFFF" stroke-width="2.5"/><text x="11" y="4">Евпатория</text></g>
+    <g transform="translate(245 188)"><circle r="13" fill="#F6A21E" fill-opacity=".19" stroke="none"/><circle r="5" fill="#F6A21E" stroke="#FFFFFF" stroke-width="2.5"/><text x="11" y="4">Симферополь</text></g>
+    <g transform="translate(414 155)"><circle r="13" fill="#F6A21E" fill-opacity=".19" stroke="none"/><circle r="5" fill="#F6A21E" stroke="#FFFFFF" stroke-width="2.5"/><text x="-11" y="4" text-anchor="end">Керчь</text></g>
+    <g transform="translate(172 217)"><circle r="13" fill="#F6A21E" fill-opacity=".19" stroke="none"/><circle r="5" fill="#F6A21E" stroke="#FFFFFF" stroke-width="2.5"/><text x="-11" y="4" text-anchor="end">Бахчисарай</text></g>
+    <g transform="translate(118 243)"><circle r="13" fill="#F6A21E" fill-opacity=".19" stroke="none"/><circle r="5" fill="#F6A21E" stroke="#FFFFFF" stroke-width="2.5"/><text x="11" y="4">Севастополь</text></g>
+    <g transform="translate(190 267)"><circle r="13" fill="#F6A21E" fill-opacity=".19" stroke="none"/><circle r="5" fill="#F6A21E" stroke="#FFFFFF" stroke-width="2.5"/><text x="-11" y="4" text-anchor="end">Ялта</text></g>
+    <g transform="translate(246 242)"><circle r="13" fill="#F6A21E" fill-opacity=".19" stroke="none"/><circle r="5" fill="#F6A21E" stroke="#FFFFFF" stroke-width="2.5"/><text x="11" y="4">Алушта</text></g>
+    <g transform="translate(338 184)"><circle r="13" fill="#F6A21E" fill-opacity=".19" stroke="none"/><circle r="5" fill="#F6A21E" stroke="#FFFFFF" stroke-width="2.5"/><text x="11" y="4">Феодосия</text></g>
+  </g>
+</svg>
